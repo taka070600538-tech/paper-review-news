@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from build_news import parse_note, classify_category, render_article_html, extract_summary, build_html, generate_site
+from build_news import parse_note, classify_category, render_article_html, extract_summary, build_html, generate_site, YOUTUBE_LINKS
 
 
 def _write_note(dir_path: Path, name: str, frontmatter: str, body: str) -> Path:
@@ -216,7 +216,8 @@ def test_build_html_uses_site_title_in_title_tag_and_heading():
 def test_build_html_includes_youtube_video_and_channel_links_above_tabs():
     html = build_html([_sample_article("a1", "記事タイトル1", "epigenetics")])
 
-    video_href = 'href="https://youtu.be/fFUVwz6roM4"'
+    # 動画は差し替わるので、ID を直書きせず YOUTUBE_LINKS の先頭から読む(2026-12-10)
+    video_href = f'href="{YOUTUBE_LINKS[0][0]}"'
     channel_href = 'href="https://www.youtube.com/channel/UClHX4olutwCBTywPOpIKfKA"'
     assert video_href in html
     assert channel_href in html
@@ -233,7 +234,7 @@ def test_build_html_includes_youtube_video_and_channel_links_above_tabs():
 def test_build_html_marks_first_youtube_link_primary_and_rest_secondary():
     html = build_html([_sample_article("a1", "記事タイトル1", "epigenetics")])
 
-    assert '<a class="youtube-link" href="https://youtu.be/fFUVwz6roM4"' in html
+    assert f'<a class="youtube-link" href="{YOUTUBE_LINKS[0][0]}"' in html
     assert (
         '<a class="youtube-link secondary" '
         'href="https://www.youtube.com/channel/UClHX4olutwCBTywPOpIKfKA"' in html
