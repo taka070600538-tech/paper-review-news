@@ -115,4 +115,4 @@ source_url: https://doi.org/10.1177/02698811231182607
 
 PDFは全7ページ（Journal of Psychopharmacology誌2023年37巻11号1051〜1057ページに相当）で、1〜5ページが本文（Introduction、Part 1：研究デザイン、Part 2：実験結果の解釈、Conclusions）とTable 1、6〜7ページがConclusionsの続き・謝辞・利益相反・参考文献です。Readツールによる直接読み込みはpoppler（pdftoppm）未導入のためエラーとなり、本スキル同梱のpdfplumberベースのフォールバックスクリプト（`extract_pdf_text.py`）で全7ページのテキストを抽出して通読しました。2段組みのため行が左右の段で混ざって抽出された箇所がありましたが、文脈から順序を復元でき、内容の読み取りに支障はありませんでした。本文中で言及される図表はTable 1のみで、Figureはありません（Table 1は1件として10項目すべてを解説）。作業部会14名・2021年の招集、10項目の構成、項目8〜10が予測妥当性側に置かれていること、高架式十字迷路でのロラゼパム（オープンアーム滞在増加）とヨヒンビン（減少）の人間での結果、能動的回避試験がドパミンD2受容体拮抗薬のスクリーニングに使われるが精神病のしくみの解明には寄与しないという主張、利益相反・資金提供なしの記載などについて、ノートの記述と本文に矛盾がないことを確認しました。著者は12名（S J Bailey, T Bast, L Chaby, B J Kinon, M K Harte, S Mead, R D Moloney, I Ragan, S C Stanford, M D Tricklebank, M Zervas, L A Ajram）であり、作業部会の人数（14名）とは一致しない点も原文どおりです。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Improving%20Translational%20Relevance%20in%20Preclinical%20Psychopharmacology%20%28iTRIPP%29.pdf)
+[元論文PDF](../../../attachments/pdf/Improving%20Translational%20Relevance%20in%20Preclinical%20Psychopharmacology%20(iTRIPP).pdf)

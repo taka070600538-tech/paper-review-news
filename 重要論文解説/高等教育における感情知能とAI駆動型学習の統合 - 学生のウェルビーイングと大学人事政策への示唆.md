@@ -109,4 +109,4 @@ EIの育成、AI学習、大学の人事政策という、通常は別々に議�
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Integrating%20Emotional%20Intelligence%20and%20AI-Driven%20Learning%20in%20Higher%20Education%20-%20Implications%20for%20Student%20Well-Being%20and%20University%20HR%20Policies.pdf)
+[元論文PDF](../../../attachments/pdf/Integrating%20Emotional%20Intelligence%20and%20AI-Driven%20Learning%20in%20Higher%20Education%20-%20Implications%20for%20Student%20Well-Being%20and%20University%20HR%20Policies.pdf)

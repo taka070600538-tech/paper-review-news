@@ -123,4 +123,4 @@ S1は各研究で用いられた指標がどのように構成されたか（合
 
 評価⑥で述べた「99%が正の関連」の解釈上の留保（出版バイアス、横断デザインによる因果の不確定、多重比較補正の欠如）は、いずれも著者ら自身が Study limitations および Discussion で明示的に述べている内容であり、本ノート独自の推測ではないことを18〜20ページの原文で確認した。同様に、⑧で挙げたセンチネルモデルの未整備についても、19ページの記述（"such a system still needs to be developed"、"a farm social worker or accidental counsellors are neither available nor trained everywhere"）に基づいている。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Relationships%20between%20farmer%20well-being%20and%20the%20welfare%20of%20their%20animals%20-%20A%20One%20Welfare%20scoping%20review.pdf)
+[元論文PDF](../../../attachments/pdf/Relationships%20between%20farmer%20well-being%20and%20the%20welfare%20of%20their%20animals%20-%20A%20One%20Welfare%20scoping%20review.pdf)

@@ -143,4 +143,4 @@ FRM→統一構造的事前情報→局所窓クロスアテンション→ク�
 
 テキスト抽出に起因する読み取り困難箇所として、数式（式1〜7）および一部の表がPDFの二段組レイアウトの影響で行が混在して抽出されており、特にp.6の式(5)〜(7)と p.9・p.11 の表周辺は文字列が交錯していた。該当箇所は前後の文脈と表の数値配列から復元して解釈しており、意味の取り違えがないことを複数回の読み返しで確認したが、数式の記号レベルでの完全な再現は保証できない。またFigure 1〜4は画像として埋め込まれているため、本ノートの図解説はキャプションと本文中の該当記述（第3.1〜3.4節、第4.1節）に基づく記述である。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/KGLA-Net%20-%20an%20efficient%20facial%20affective%20computing%20framework%20for%20psychomotor%20phenotyping%20in%20psychiatry.pdf)
+[元論文PDF](../../../attachments/pdf/KGLA-Net%20-%20an%20efficient%20facial%20affective%20computing%20framework%20for%20psychomotor%20phenotyping%20in%20psychiatry.pdf)

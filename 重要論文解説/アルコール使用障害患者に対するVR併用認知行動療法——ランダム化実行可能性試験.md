@@ -100,4 +100,4 @@ PDF全12ページを、pdfplumberによるテキスト抽出（スキル同梱�
 
 Table 1の群ラベルの抽出崩れ（「TBC」）と、Table 2の範囲表記の不整合（PACSの符号、BDI-IIの「13-5」）は原文の表記をそのまま指摘しました。登録番号の食い違いも原文どおりです。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Virtual%20reality-assisted%20cognitive%20behavioral%20therapy%20for%20patients%20with%20alcohol%20use%20disorder%20-%20a%20randomized%20feasibility%20study.pdf)
+[元論文PDF](../../../attachments/pdf/Virtual%20reality-assisted%20cognitive%20behavioral%20therapy%20for%20patients%20with%20alcohol%20use%20disorder%20-%20a%20randomized%20feasibility%20study.pdf)

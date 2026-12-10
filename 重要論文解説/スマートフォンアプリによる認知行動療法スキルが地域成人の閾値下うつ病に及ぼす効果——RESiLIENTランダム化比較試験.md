@@ -127,4 +127,4 @@ Table 3 と同じ交互作用込みの解析を、対照を健康情報（Table 
 
 ---
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Cognitive%20behavioral%20therapy%20skills%20via%20a%20smartphone%20app%20for%20subthreshold%20depression%20among%20adults%20in%20the%20community%20-%20the%20RESiLIENT%20randomized%20controlled%20trial.pdf)
+[元論文PDF](../../../attachments/pdf/Cognitive%20behavioral%20therapy%20skills%20via%20a%20smartphone%20app%20for%20subthreshold%20depression%20among%20adults%20in%20the%20community%20-%20the%20RESiLIENT%20randomized%20controlled%20trial.pdf)

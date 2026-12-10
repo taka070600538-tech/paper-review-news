@@ -104,4 +104,4 @@ PDF全19ページを読みました。Readツールでの直接読み込みは�
 
 信頼区間の上限（1.12と1.17）、不安のP値（.27と.28）、必要人数（42人と52人）、Table 3の効果量（.005と.05）、PIFSを1回しか測っていないのに3時点のαが報告されていること。これらはいずれも原文どおりの食い違いとして、ノート内で指摘しました。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Effect%20of%20a%20Cognitive%20Behavioral%20Therapy%E2%80%93Based%20AI%20Chatbot%20on%20Depression%20and%20Loneliness%20in%20Chinese%20University%20Students%20-%20Randomized%20Controlled%20Trial%20With%20Financial%20Stress%20Moderation.pdf)
+[元論文PDF](../../../attachments/pdf/Effect%20of%20a%20Cognitive%20Behavioral%20Therapy–Based%20AI%20Chatbot%20on%20Depression%20and%20Loneliness%20in%20Chinese%20University%20Students%20-%20Randomized%20Controlled%20Trial%20With%20Financial%20Stress%20Moderation.pdf)

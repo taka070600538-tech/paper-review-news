@@ -64,4 +64,4 @@ IEACPを、WHO「AI for Health倫理ガバナンス」、AI4People倫理フレ�
 
 PDF全17ページ（本文・Table1〜5・参考文献リストを含む）をすべてテキスト抽出により通読した。ローカル環境にpoppler（pdftoppm）が未導入だったため、本スキル同梱の`extract_pdf_text.py`によるpdfplumberベースのテキスト抽出にフォールバックし、全ページのテキストを取得できたことを確認した。画像や図表がテキストとして抽出できているかは、Table1〜5がいずれも表形式のテキストとして正しく抽出されていることから問題なしと判断した。本文中に言及のあるFigureは存在せず、Table1〜5の5つのTableをすべて解説に含めたことを確認した。Abstract・Introduction・Framework development methodology・IEACP framework各段階の解説・Patient and lived experience involvement methods・Framework applications・Discussion・Conclusionまで、Discussion（限界の明記：経験的検証が未実施である点）とConclusionの内容を含めて確認しており、評価項目の根拠として反映した。著者名・雑誌名・DOI・受理日等の書誌情報は1ページ目のヘッダー情報と照合して記述した。
 
-[元論文PDF](../../添付ファイル/PDF/Ethical%20decision-making%20for%20AI%20in%20mental%20health%20-%20the%20Integrated%20Ethical%20Approach%20for%20Computational%20Psychiatry%20%28IEACP%29%20framework.pdf)
+[元論文PDF](../../../attachments/pdf/Ethical%20decision-making%20for%20AI%20in%20mental%20health%20-%20the%20Integrated%20Ethical%20Approach%20for%20Computational%20Psychiatry%20%28IEACP%29%20framework.pdf)

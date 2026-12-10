@@ -103,4 +103,4 @@ Supplementary Figure 1は、溶媒に加えたウシ血清アルブミン（BSA�
 - **数値の照合**：投与量（IL-1β 50μg/kg、TNF-α 250μg/kg、IL-6 250μg/kg、併用時IL-1β 0.5μg/kg）、交配は投与約4週後、子の行動試験は8週齢、各P値（0.027、<0.0001、0.048、0.039、0.045、0.004、0.048、0.067）、tsRNAの変化量−0.81〜−1.24、piRNAクラスター139の変化量−1.68、GEO番号GSE329980は原文と一致する。
 - **原文側の不整合**：結果の本文では「5つのtsRNAが減少」と書く一方、Figure 6の説明と考察では「7つ」としている。ノートでは「個別5つ＋tRNA由来断片の合計2つ＝7つ」と整理した。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Paternal%20cytokine%20administration%20alters%20sperm%20small%20ncRNAs%20and%20offspring%20brain%20and%20behavior.pdf)
+[元論文PDF](../../../attachments/pdf/Paternal%20cytokine%20administration%20alters%20sperm%20small%20ncRNAs%20and%20offspring%20brain%20and%20behavior.pdf)

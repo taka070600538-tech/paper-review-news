@@ -117,4 +117,4 @@ PDF全21ページ(表紙・要旨、序論、研究課題、文献レビュー�
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/AI-driven%20emotional%20support%20as%20a%20predictor%20of%20digital%20well-being%20among%20undergraduate%20students%20in%20Pakistan.pdf)
+[元論文PDF](../../../attachments/pdf/AI-driven%20emotional%20support%20as%20a%20predictor%20of%20digital%20well-being%20among%20undergraduate%20students%20in%20Pakistan.pdf)

@@ -96,4 +96,4 @@ Fig. 2と同じ神経回路の模式図上に、シロシビン（初回通過�
 
 本論文は独自の実験データを報告する原著研究ではなく叙述的総説であるため、8項目評価では②「サンプルサイズと選択基準」を「取り上げた薬剤・文献の選択基準」、④「統計分析の妥当性」を「引用されたエビデンスの定量的取り扱いの妥当性」に読み替え、その旨を評価冒頭に明記した。本文中の数値（MDD生涯有病率11%、TRDが20〜30%、寛解後1年以内の再燃最大80%、10年回復率40%、ボルチオキセチン10mg開始・5〜20mg調整、コクラン17試験のRR/平均差、エスケタミンのメタ解析のRR/OR、ケタミン0.5mg/kgを40分で静注、シロシビン12〜25mgで40分以内に効果発現・3〜6時間持続・半減期約2.5時間、頭痛67%・悪心27%・疲労7%、シロシビン群87%対エスシタロプラム群83%の有害事象報告割合、ブレキサノロン60時間持続点滴・21名の第II相・最大3万4000ドル、hsCRPカットオフ3mg/L）および固有名詞（Brintellix、Spravato、Zulresso、Carhart-Harris & Nutt、Koesters 2017、Zheng 2020、Dean 2021、Nettis 2021、Rosenblat 2018、Zanos 2016、Leal 2021）は、PDF本文の該当箇所と照合し、ノート内の記述との間に矛盾がないことを確認した。なお本PDFは2段組であり、pdfplumberによる抽出では左右の段が行単位で交互に混在する箇所があったため、文脈から段の切り分けを再構成して読解している。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Recent%20Advances%20in%20the%20Psychopharmacology%20of%20Major%20Depressive%20Disorder.pdf)
+[元論文PDF](../../../attachments/pdf/Recent%20Advances%20in%20the%20Psychopharmacology%20of%20Major%20Depressive%20Disorder.pdf)

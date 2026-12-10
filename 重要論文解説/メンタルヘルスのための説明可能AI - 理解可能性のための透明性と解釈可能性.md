@@ -108,4 +108,4 @@ Table 1の分類軸(応用目的、手法、XAI手法、定義の有無、人間
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Explainable%20artificial%20intelligence%20for%20mental%20health%20through%20transparency%20and%20interpretability%20for%20understandability.pdf)
+[元論文PDF](../../../attachments/pdf/Explainable%20artificial%20intelligence%20for%20mental%20health%20through%20transparency%20and%20interpretability%20for%20understandability.pdf)

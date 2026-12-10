@@ -100,4 +100,4 @@ LLMの「迎合性」(sycophancy、利用者に同調しすぎる傾向)や危�
 - **版について**:本PDFは arXiv:2602.04487 で公開された**著者稿(arXiv版)であり、出版社(ACM)の最終版ではありません**。ページ体裁はACM形式でDOI(10.1145/3776734.3794563)・受理日(2025年12月8日受付、2026年1月12日採択)も記載されていますが、最終版と細部(図の体裁・文言)が異なる可能性があります。frontmatter の source_url はACM掲載版のDOIを指しています。
 - 評価対象モデルに本ノートの作成に使ったAIと同系列の Claude が含まれていますが、記述は論文の報告内容に限定し、独自の評価を加えていません。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/The%20Supportiveness-Safety%20Tradeoff%20in%20LLM%20Well-Being%20Agents.pdf)
+[元論文PDF](../../../attachments/pdf/The%20Supportiveness-Safety%20Tradeoff%20in%20LLM%20Well-Being%20Agents.pdf)

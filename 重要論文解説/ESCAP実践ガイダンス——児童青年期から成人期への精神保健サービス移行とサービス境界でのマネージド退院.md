@@ -61,4 +61,4 @@ source_url: https://doi.org/10.1007/s00787-026-03006-6
 
 本ノートは、PDF全12ページ(page_1〜page_12)を、スキル同梱のpdfplumberによるテキスト抽出(`extract_pdf_text.py`)で全て通読して作成しました(ReadツールのPDF直接読みはpoppler未導入で失敗したためフォールバックを使用)。要旨、序論、方法(4段階、MILESTONE、PPI、限界)、第1部(推奨1〜46)、第2部(推奨47〜56)、宣言、参考文献一覧を確認しています。推奨の総数は56、Tableは掲載なし、Figureは本文で言及されるFigure 1の1点のみです。Figure 1は画像データでありテキスト抽出では内容が取り出せず、ページ画像の描画もできなかったため、その解説はキャプションと本文構成からの推定であることを明記しました。数値(境界年齢16〜25歳、約6か月前の計画開始、3か月以内の追跡、TROMは4〜6か月以内、10か国、8か国のMILESTONE、PPI 3名)は本文の記載と照合済みです。
 
-[元論文PDF](../../../添付ファイル/PDF/European%20Society%20of%20Child%20and%20Adolescent%20Psychiatry%20%28ESCAP%29%20practical%20guidance%20for%20clinicians%20and%20mental%20health%20services%20regarding%20child%20to%20adult%20mental%20health%20service%20transitions%20and%20managed%20discharge%20at%20the%20service%20boundary.pdf)
+[元論文PDF](../../../attachments/pdf/European%20Society%20of%20Child%20and%20Adolescent%20Psychiatry%20(ESCAP)%20practical%20guidance%20for%20clinicians%20and%20mental%20health%20services%20regarding%20child%20to%20adult%20mental%20health%20service%20transitions%20and%20managed%20discharge%20at%20the%20service%20boundary.pdf)

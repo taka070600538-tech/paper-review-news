@@ -71,4 +71,4 @@ AIツール開発を4段階の流れ図で示しています。ステップ1は�
 
 PDF全7ページ(1〜6ページ前半が本文、6〜7ページが参考文献68件・謝辞・著者貢献・利益相反)を、Readツールの画像化がpoppler未導入で使えなかったためpdfplumberによるテキスト抽出で全ページ読みました。単語間の空白が欠落し、2段組みが混在して抽出されたため、文脈で再構成しています。Box 1の右側(バイオマーカーの分類)は文字が縦に崩れており、細部は確認できていません。本文で言及される図はFig. 1・Fig. 2、囲みはBox 1・Box 2で、Tableはありません。1818人・AUC約0.77/0.79、精度約90%、1801人・約62%、800人・22か国・4%、NYUTronの700万件以上の診療記録などの数値は本文と照合済みです。Fig. 1キャプションの「correlated」はBox 2の記述と矛盾するため、誤記の可能性として注記しました。
 
-[元論文PDF](../../../添付ファイル/PDF/A%20cautionary%20tale%20for%20AI%20and%20machine%20learning%20in%20psychiatry.pdf)
+[元論文PDF](../../../attachments/pdf/A%20cautionary%20tale%20for%20AI%20and%20machine%20learning%20in%20psychiatry.pdf)

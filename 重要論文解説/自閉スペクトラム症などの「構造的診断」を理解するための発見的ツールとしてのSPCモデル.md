@@ -143,4 +143,4 @@ PDF全11ページ（要旨、序論、Box 1、SPCモデル各論、心理力動�
 
 ノートで指摘した用語の不一致（Conditions／states／situational）は原文どおりの記載で、転記ミスではありません。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/The%20SPC%20model%20as%20a%20heuristic%20tool%20to%20better%20understand%20autism%20spectrum%20disorder%20and%20other%20structural%20diagnosis%20in%20psychiatry%20and%20psychotherapy.pdf)
+[元論文PDF](../../../attachments/pdf/The%20SPC%20model%20as%20a%20heuristic%20tool%20to%20better%20understand%20autism%20spectrum%20disorder%20and%20other%20structural%20diagnosis%20in%20psychiatry%20and%20psychotherapy.pdf)

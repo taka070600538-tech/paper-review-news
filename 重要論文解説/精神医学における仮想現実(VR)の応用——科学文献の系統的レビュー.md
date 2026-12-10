@@ -97,4 +97,4 @@ Step 1：陽性症状に対する没入型VR研究は2,601件中6件しか採用
 - **数値の照合**：9件RCT n=371、15件RCT n=720（1998〜2022年）、26件RCT n=1,649、小児5研究（4〜18歳）、PTSDメタ解析21研究／12件統合、11研究n=438、2,601件中6件、23論文、14研究n=678、37件／319件、848件中70件（AMSTAR）、1,611件中41件、いずれも原文と一致する。
 - **留保**：参考文献27〜43番が本文で引用されていない点、15番の発行年・17番の掲載誌の欠落は原文側の不備であり、評価②⑤で指摘した。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Applications%20of%20Virtual%20Reality%20in%20Psychiatry.%20Systematic%20Review%20of%20the%20Scientific%20Literature.pdf)
+[元論文PDF](../../../attachments/pdf/Applications%20of%20Virtual%20Reality%20in%20Psychiatry.%20Systematic%20Review%20of%20the%20Scientific%20Literature.pdf)

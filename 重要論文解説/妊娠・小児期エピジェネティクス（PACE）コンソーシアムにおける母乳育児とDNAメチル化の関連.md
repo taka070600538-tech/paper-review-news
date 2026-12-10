@@ -95,4 +95,4 @@ Figure 2点・Table 2点を網羅し、本文から参照される補足資料�
 
 論文内の軽微な不一致として次を確認した：①完全母乳期間のNが表1では1851、表2では1852。②ALADの固定効果p値が表2では9.48×10⁻⁹、Fig. 1では9.24×10⁻⁹。③Fig. 1の説明文は「年齢順」とするが、図中ではGLAKU（12.31歳）がIOW（10.00歳）・HOMEより上に並んでいる。④考察で「≥3か月」とあるが、解析定義は「>3か月」。いずれも結論を変えるものではない。表2のEWASカタログ列（過去の関連形質）は回転表のため行の対応が一部判別しにくく、ノートでは本文の記述（年齢、アルコール、性別、炎症マーカー）に沿って記載した。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Breastfeeding%20association%20with%20DNA%20methylation%20in%20the%20pregnancy%20and%20childhood%20epigenetics%20%28PACE%29%20consortium.pdf)
+[元論文PDF](../../../attachments/pdf/Breastfeeding%20association%20with%20DNA%20methylation%20in%20the%20pregnancy%20and%20childhood%20epigenetics%20(PACE)%20consortium.pdf)

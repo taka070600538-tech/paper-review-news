@@ -88,4 +88,4 @@ source_url: https://doi.org/10.3390/brainsci16020187
 
 ---
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/MAC-MAB-RCS%20-%20An%20Integrative%20Regulatory%20Control%20Framework%20for%20Risk%20Stratification%20and%20Personalized%20Intervention%20in%20Addiction%20Psychiatry.pdf)
+[元論文PDF](../../../attachments/pdf/MAC-MAB-RCS%20-%20An%20Integrative%20Regulatory%20Control%20Framework%20for%20Risk%20Stratification%20and%20Personalized%20Intervention%20in%20Addiction%20Psychiatry.pdf)

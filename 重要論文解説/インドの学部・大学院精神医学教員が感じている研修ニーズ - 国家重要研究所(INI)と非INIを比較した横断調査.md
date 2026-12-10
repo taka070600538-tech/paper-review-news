@@ -106,4 +106,4 @@ SPSSで記述統計とカイ二乗検定・t検定を行った単純な分析で
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Felt%20needs%20of%20undergraduate%20and%20postgraduate%20psychiatry%20teachers%20in%20India%20Cross-sectional%20survey%20across%20institutes%20of%20National%20Importance%20%28INI%29%20and%20Non-INIs.pdf)
+[元論文PDF](../../../attachments/pdf/Felt%20needs%20of%20undergraduate%20and%20postgraduate%20psychiatry%20teachers%20in%20India%20Cross-sectional%20survey%20across%20institutes%20of%20National%20Importance%20(INI)%20and%20Non-INIs.pdf)

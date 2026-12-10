@@ -118,4 +118,4 @@ Hardy–Weinberg平衡（HWE）の検定を視覚化した図。HWEとは「集�
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Prevalence%20of%20CYP2C19%20Poor%20Metabolisers%20Among%20South%20Indian%20Psychiatric%20Patients%20-%20A%20Pharmacogenetic%20Perspective%20Toward%20Precision%20Psychopharmacology.pdf)
+[元論文PDF](../../../attachments/pdf/Prevalence%20of%20CYP2C19%20Poor%20Metabolisers%20Among%20South%20Indian%20Psychiatric%20Patients%20-%20A%20Pharmacogenetic%20Perspective%20Toward%20Precision%20Psychopharmacology.pdf)

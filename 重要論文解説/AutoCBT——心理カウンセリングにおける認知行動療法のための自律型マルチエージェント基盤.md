@@ -120,4 +120,4 @@ LLMによるCBT支援の研究自体は既にCBT-LLM、CoCoA、Woebotなど蓄�
 
 ---
 
-[元論文PDF](../../添付ファイル/PDF/AutoCBT%20-%20An%20Autonomous%20Multi-agent%20Framework%20for%20Cognitive%20Behavioral%20Therapy%20in%20Psychological%20Counseling.pdf)
+[元論文PDF](../../../attachments/pdf/AutoCBT%20-%20An%20Autonomous%20Multi-agent%20Framework%20for%20Cognitive%20Behavioral%20Therapy%20in%20Psychological%20Counseling.pdf)

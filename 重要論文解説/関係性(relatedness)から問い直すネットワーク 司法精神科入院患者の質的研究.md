@@ -82,4 +82,4 @@ PDF全15ページ(本文1〜13ページ、倫理・著者貢献・生成AI使用
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Rethinking%20networks%20through%20relatedness%20-%20a%20qualitative%20study%20among%20inpatients%20in%20forensic%20psychiatry.pdf)
+[元論文PDF](../../../attachments/pdf/Rethinking%20networks%20through%20relatedness%20-%20a%20qualitative%20study%20among%20inpatients%20in%20forensic%20psychiatry.pdf)

@@ -101,4 +101,4 @@ source_url: https://doi.org/10.1093/psyrad/kkaf024
 
 ---
 
-[元論文PDF](../../添付ファイル/PDF/Towards%20closed-loop%20precision%20psychiatry%20-%20Integrating%20MRI%20biomarkers%20for%20individualized%20care%20of%20major%20depressive%20disorder.pdf)
+[元論文PDF](../../../attachments/pdf/Towards%20closed-loop%20precision%20psychiatry%20-%20Integrating%20MRI%20biomarkers%20for%20individualized%20care%20of%20major%20depressive%20disorder.pdf)

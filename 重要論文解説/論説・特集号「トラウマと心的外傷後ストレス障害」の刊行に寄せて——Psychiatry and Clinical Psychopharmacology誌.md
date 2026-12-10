@@ -120,4 +120,4 @@ Modlin らは、トラウマに対するサイケデリック療法(シロシビ
 - **評価で指摘した論説側の問題**:3MDRへの偏り、総論の「計算論的モデリング」と各論のずれ、利益相反の開示が見当たらないこと、英文の脱字・不一致、所属とメールアドレスの不一致は、PDFの記載に基づく指摘です。
 - **論説としての扱い**:8項目評価は論説の文脈に読み替えたことを、評価の冒頭に明記しました。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Editorial%20Appreciation%20Special%20Issue%20on%20Trauma%20and%20Posttraumatic%20Stress%20Disorders%20Published%20in%20Psychiatry%20and%20Clinical%20Psychopharmacology%20%28PCP%29.pdf)
+[元論文PDF](../../../attachments/pdf/Editorial%20Appreciation%20Special%20Issue%20on%20Trauma%20and%20Posttraumatic%20Stress%20Disorders%20Published%20in%20Psychiatry%20and%20Clinical%20Psychopharmacology%20(PCP).pdf)

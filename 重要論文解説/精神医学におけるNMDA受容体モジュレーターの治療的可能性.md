@@ -119,4 +119,4 @@ Readツールで直接PDFを読もうとしたところ、pdftoppm未導入の�
 
 ---
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Therapeutic%20potential%20of%20N-methyl-D-aspartate%20receptor%20modulators%20in%20psychiatry.pdf)
+[元論文PDF](../../../attachments/pdf/Therapeutic%20potential%20of%20N-methyl-D-aspartate%20receptor%20modulators%20in%20psychiatry.pdf)

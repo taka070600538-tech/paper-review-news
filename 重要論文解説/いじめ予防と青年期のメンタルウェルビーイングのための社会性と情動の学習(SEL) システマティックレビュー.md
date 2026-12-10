@@ -93,4 +93,4 @@ PRISMA に沿ったシステマティックレビューで、統合は数値を�
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Social-emotional%20Learning%20for%20Bullying%20Prevention%20and%20Adolescent%20Mental%20Well-Being%20-%20A%20Systematic%20Review.pdf)
+[元論文PDF](../../../attachments/pdf/Social-emotional%20Learning%20for%20Bullying%20Prevention%20and%20Adolescent%20Mental%20Well-Being%20-%20A%20Systematic%20Review.pdf)

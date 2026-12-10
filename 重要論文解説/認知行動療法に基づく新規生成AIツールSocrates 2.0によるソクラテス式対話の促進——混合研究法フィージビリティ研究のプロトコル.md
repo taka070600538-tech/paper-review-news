@@ -86,4 +86,4 @@ CBTの具体的技法（ソクラテス式対話）に特化し、治療者・�
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/A%20Novel%20Cognitive%20Behavioral%20Therapy-Based%20Generative%20AI%20Tool%20(Socrates%202.0)%20to%20Facilitate%20Socratic%20Dialogue%20-%20Protocol%20for%20a%20Mixed%20Methods%20Feasibility%20Study.pdf)
+[元論文PDF](../../../attachments/pdf/A%20Novel%20Cognitive%20Behavioral%20Therapy-Based%20Generative%20AI%20Tool%20(Socrates%202.0)%20to%20Facilitate%20Socratic%20Dialogue%20-%20Protocol%20for%20a%20Mixed%20Methods%20Feasibility%20Study.pdf)

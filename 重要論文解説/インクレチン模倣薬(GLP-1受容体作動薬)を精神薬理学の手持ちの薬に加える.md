@@ -75,4 +75,4 @@ PMC の記事ページに表示された本文全文(Abstract、Introduction か
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Incretin%20Mimetics%20%28GLP-1%20Agonists%29%20as%20an%20Addition%20to%20the%20Psychopharmacology%20Armamentarium.pdf)
+[元論文PDF](../../../attachments/pdf/Incretin%20Mimetics%20(GLP-1%20Agonists)%20as%20an%20Addition%20to%20the%20Psychopharmacology%20Armamentarium.pdf)

@@ -76,4 +76,4 @@ LMS研究の中心は、採用意図を測る量的なUTAUT研究であった。
 
 PDF全7ページ（本文は1〜6ページ、7ページは参考文献）を、Readツールが利用できなかったため、スキル同梱の `extract_pdf_text.py`（pdfplumber）でテキスト抽出して全ページ読んだ。本文の章（序論、文献レビュー、理論的枠組み、目的、方法、結果、考察、結論、利益相反）と Figure 1・Table 1（本文中に言及のある図表は各1点のみ、補足資料なし）を確認した。ノート中の数値（参加者40名、面接45〜60分、1年以上のMoodle利用、5つの主題、主題分析6段階、保管5年）、大学名（ズールーランド大学）、手法名（反省的主題分析、NVivo、ピアデブリーフィング、メンバーチェッキング）は本文と照合し、矛盾がないことを確認した。本PDFは2段組のため、抽出では左右の段が行単位で混在した箇所（とくに結果と考察）があり、文脈から段を再構成して読解した。Table 1 は列の対応がずれて抽出されたため、主題名と下位主題の対応は本文の主題見出しと照合して整理した。「各主題の該当人数」「サンプルの属性内訳」「研究の限界節」が論文中に無いことは、全ページを通読して確認した上での記述である。また、受理日が「19 January 2025」と記載されているが、投稿・改訂が2026年1月であることから誤記と考えられる（本ノートでは扱っていない）。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Exploring%20the%20influence%20of%20compulsory%20adoption%20of%20a%20learning%20management%20system%20on%20the%20students%27%20mental%20well-being%20at%20a%20rural%20university%20in%20South%20Africa.pdf)
+[元論文PDF](../../../attachments/pdf/Exploring%20the%20influence%20of%20compulsory%20adoption%20of%20a%20learning%20management%20system%20on%20the%20students'%20mental%20well-being%20at%20a%20rural%20university%20in%20South%20Africa.pdf)

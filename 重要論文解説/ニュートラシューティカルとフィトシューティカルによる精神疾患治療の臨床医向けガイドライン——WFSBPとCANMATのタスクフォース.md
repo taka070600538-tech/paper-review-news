@@ -108,4 +108,4 @@ CANMATの2009年・2016年版を更新し、精神科の主要な疾患(うつ�
 - **数値の照合**:対象が15種+10種であること、オメガ3(うつ病併用、18試験1619人)、セントジョーンズワート(35試験6993人)、ビタミンD(27試験7651人)、プロバイオティクス(6試験302人)、亜鉛(3試験124人)、メチル葉酸(7試験966人)、SAMe(5試験711人)、サフラン(14試験620人)、クルクミン(10試験531人)、ラベンダー(うつ病3試験325人、全般不安症3試験813人)、NAC(強迫症8試験312人、統合失調症7試験440人)、メチル葉酸(統合失調症10試験840人)、イチョウ(統合失調症8試験571人)、合意の基準(80%以上、投票3回)、検索期間(2020年5〜9月)が、本文の記載と一致することを確認しました。
 - **原文側の不整合**:①統合失調症へのビタミンDが、本文・Table 6では「非推奨(−)」、要旨では「+」、結論では「弱い推奨」。②うつ病へのラベンダーが、Table 4では「++」、本文では「弱い推奨(+)」。③要旨と結論は「単極性うつ病へのNAC(併用)」を±としていますが、本文で評価されたのは双極性障害へのNAC。④要旨でCANMATの名前が「Canadian Network for Mood and Anxiety Disorders」と誤記されています(正しくは Treatments)。ノートではこれらを原文の問題として記し、どちらかに合わせて書き換えてはいません。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Clinician%20guidelines%20for%20the%20treatment%20of%20psychiatric%20disorders%20with%20nutraceuticals%20and%20phytoceuticals%20-%20The%20WFSBP%20and%20CANMAT%20Taskforce.pdf)
+[元論文PDF](../../../attachments/pdf/Clinician%20guidelines%20for%20the%20treatment%20of%20psychiatric%20disorders%20with%20nutraceuticals%20and%20phytoceuticals%20-%20The%20WFSBP%20and%20CANMAT%20Taskforce.pdf)

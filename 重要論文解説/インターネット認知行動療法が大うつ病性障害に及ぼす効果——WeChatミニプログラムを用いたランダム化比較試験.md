@@ -97,4 +97,4 @@ PPSとFASでPHQ-9の差（β＝−4.83と−4.66）や反応・寛解率の優�
 - **原文側に見つかった不整合（ノートでは指摘として記載）**：①Table 1の「最近の有害ライフイベント」で、全体列の「1〜3件：19（23%）」と「4件以上：58（69%）」が、各群の合計（1〜3件：58人、4件以上：19人）と入れ替わっている。②方法の節に「Chinese Clinical Trail Registry」という綴りの誤りがある（Trial）。③本文中にサンプルサイズ計算の記載が見当たらない。④考察では、非専門職による内容面以外の支援しか行っていないことを理由に本介入を「ガイドなしICBT」に分類しているが、抄録や方法では「非専門職による一般的支援付きICBT」と表現されており、ガイドの有無の位置づけがやや曖昧である。
 - **利益相反**：責任著者ではないが共著者のRoger S McIntyre氏が多数の製薬企業から講演料・コンサルタント料を受け、Braxia Scientific社のCEOである旨が開示されている。本研究はICBTの検証であり薬剤とは直接関係しないが、評価の際の背景情報として記録する。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/The%20Effect%20of%20Internet-Based%20Cognitive%20Behavioral%20Therapy%20on%20Major%20Depressive%20Disorder%20-%20Randomized%20Controlled%20Trial.pdf)
+[元論文PDF](../../../attachments/pdf/The%20Effect%20of%20Internet-Based%20Cognitive%20Behavioral%20Therapy%20on%20Major%20Depressive%20Disorder%20-%20Randomized%20Controlled%20Trial.pdf)

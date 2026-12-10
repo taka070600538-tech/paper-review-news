@@ -120,4 +120,4 @@ PLS-SEMは小標本かつ予測志向の分析に適した手法であり、159�
 
 ---
 
-[元論文PDF](../../添付ファイル/PDF/Financial%20Literacy%2C%20Financial%20Self-Efficacy%2C%20and%20Financial%20Well-Being%20Among%20Generation%20Z%20-%20Evidence%20from%20Batam%2C%20Indonesia.pdf)
+[元論文PDF](../../../attachments/pdf/Financial%20Literacy%2C%20Financial%20Self-Efficacy%2C%20and%20Financial%20Well-Being%20Among%20Generation%20Z%20-%20Evidence%20from%20Batam%2C%20Indonesia.pdf)

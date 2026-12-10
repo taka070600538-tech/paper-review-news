@@ -129,4 +129,4 @@ source_url: https://doi.org/10.3389/fpsyt.2024.1346059
 
 ---
 
-[元論文PDF](../../添付ファイル/PDF/Beyond%20Discrimination%20-%20Generative%20AI%20Applications%20and%20Ethical%20Challenges%20in%20Forensic%20Psychiatry.pdf)
+[元論文PDF](../../../attachments/pdf/Beyond%20Discrimination%20-%20Generative%20AI%20Applications%20and%20Ethical%20Challenges%20in%20Forensic%20Psychiatry.pdf)

@@ -84,4 +84,4 @@ source_url: https://doi.org/10.3389/fpsyt.2026.1871297
 
 ---
 
-[元論文PDF](../../添付ファイル/PDF/Exercise%20as%20a%20multimodal%20intervention%20for%20adolescent%20depression%20-%20integrating%20neuroplasticity%2C%20BDNF%20signaling%2C%20stress%20biomarkers%2C%20exercise%20intensity%2C.pdf)
+[元論文PDF](../../../attachments/pdf/Exercise%20as%20a%20multimodal%20intervention%20for%20adolescent%20depression%20-%20integrating%20neuroplasticity%2C%20BDNF%20signaling%2C%20stress%20biomarkers%2C%20exercise%20intensity%2C.pdf)

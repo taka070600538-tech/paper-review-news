@@ -116,4 +116,4 @@ PDF全42ページ(本文1〜16ページ、参考文献17〜24ページ、補足�
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Interaction%20with%20AI%20companions%20and%20psychological%20well-being.pdf)
+[元論文PDF](../../../attachments/pdf/Interaction%20with%20AI%20companions%20and%20psychological%20well-being.pdf)

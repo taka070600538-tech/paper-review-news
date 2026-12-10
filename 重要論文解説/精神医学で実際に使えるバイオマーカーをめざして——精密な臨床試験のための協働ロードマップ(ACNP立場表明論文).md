@@ -94,4 +94,4 @@ AI 由来マーカーに対して、モデルの固定、解析計画の事前�
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Toward%20actionable%20biomarkers%20in%20psychiatry%20a%20collaborative%20roadmap%20for%20precision%20clinical%20trials.%20An%20ACNP%20position%20paper.pdf)
+[元論文PDF](../../../attachments/pdf/Toward%20actionable%20biomarkers%20in%20psychiatry%20a%20collaborative%20roadmap%20for%20precision%20clinical%20trials.%20An%20ACNP%20position%20paper.pdf)

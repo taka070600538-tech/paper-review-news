@@ -80,4 +80,4 @@ PDF全5ページ(本文1〜5ページ、参考文献5ページ)を、スキル�
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/GLP-1%20Agonists%20for%20Pediatric%20Psychopharmacology%20-%20Opportunities%20and%20Cautions.pdf)
+[元論文PDF](../../../attachments/pdf/GLP-1%20Agonists%20for%20Pediatric%20Psychopharmacology%20-%20Opportunities%20and%20Cautions.pdf)

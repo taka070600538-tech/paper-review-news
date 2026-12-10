@@ -64,4 +64,4 @@ PDF(全7ページ、本文1079〜1085ページ)は Read ツールの直接読み
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Reporting%20guidelines%20for%20Case%20Reports%20In%20Mental%20health%20and%20Psychiatry%20%28CRIMP%29.pdf)
+[元論文PDF](../../../attachments/pdf/Reporting%20guidelines%20for%20Case%20Reports%20In%20Mental%20health%20and%20Psychiatry%20(CRIMP).pdf)

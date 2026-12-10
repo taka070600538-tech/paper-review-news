@@ -110,4 +110,4 @@ RASAのインタープリター・トラッカー・ポリシーという一般�
 - **数値の照合**：学習例文17個、意図4種類（Greetings・Confirm・Bye・Diagnosis）、メニュー7項目、意図分類精度0.99375、エンティティ完全性0.92、エンティティ抽出精度1、Table Iの各セル値（12、5、4、16、600）、研究費の番号（カザフスタン共和国教育省、IRN AP09259140）は原文と一致する。
 - **原文側の不整合**：①タイトル・要旨はAIMLを用いたとするが、方法・結果ではRASAで実装している。②要旨・序論の「利用者研究で幸福感が有意に改善」に対応する結果が本文にない。③Table Iの合計欄が各セルの和と合わない。④Fig. 2〜4のキャプションが同一。⑤第V章の小見出しで「E. Ongoing Support and Maintenance」が重複（内容は過度な依存の問題）し、「B. Ethical Considerations」が章見出しより前に置かれている。⑥引用番号と文献内容の食い違いが複数ある。ノートではこれらを原文の問題として指摘し、原文にない結果を補って書くことはしていない。
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Artificial%20Intelligence%20Enabled%20Mobile%20Chatbot%20Psychologist%20using%20AIML%20and%20Cognitive%20Behavioral%20Therapy.pdf)
+[元論文PDF](../../../attachments/pdf/Artificial%20Intelligence%20Enabled%20Mobile%20Chatbot%20Psychologist%20using%20AIML%20and%20Cognitive%20Behavioral%20Therapy.pdf)

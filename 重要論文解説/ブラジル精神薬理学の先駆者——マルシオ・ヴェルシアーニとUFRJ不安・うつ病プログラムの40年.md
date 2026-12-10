@@ -80,4 +80,4 @@ tags:
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Pioneering%20Psychopharmacology%20in%20Brazil%20-%20Marcio%20Versiani%20and%2040%20Years%20of%20the%20Anxiety%20and%20Depression%20Program%20at%20UFRJ.pdf)
+[元論文PDF](../../../attachments/pdf/Pioneering%20Psychopharmacology%20in%20Brazil%20-%20Marcio%20Versiani%20and%2040%20Years%20of%20the%20Anxiety%20and%20Depression%20Program%20at%20UFRJ.pdf)

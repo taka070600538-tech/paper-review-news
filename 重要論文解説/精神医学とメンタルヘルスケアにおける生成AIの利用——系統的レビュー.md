@@ -97,4 +97,4 @@ AI一般やチャットボットを対象とした系統的レビューは複数
 
 ---
 
-[元論文PDF](../../添付ファイル/PDF/Use%20of%20generative%20artificial%20intelligence%20%28AI%29%20in%20psychiatry%20and%20mental%20health%20care%20-%20a%20systematic%20review.pdf)
+[元論文PDF](../../../attachments/pdf/Use%20of%20generative%20artificial%20intelligence%20%28AI%29%20in%20psychiatry%20and%20mental%20health%20care%20-%20a%20systematic%20review.pdf)

@@ -92,4 +92,4 @@ source_url: https://doi.org/10.2196/84501
 
 ---
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Accelerating%20Digital%20Mental%20Health%20-%20The%20Society%20of%20Digital%20Psychiatry%27s%20Three-Pronged%20Road%20Map%20for%20Education,%20Digital%20Navigators,%20and%20AI.pdf)
+[元論文PDF](../../../attachments/pdf/Accelerating%20Digital%20Mental%20Health%20-%20The%20Society%20of%20Digital%20Psychiatry's%20Three-Pronged%20Road%20Map%20for%20Education,%20Digital%20Navigators,%20and%20AI.pdf)

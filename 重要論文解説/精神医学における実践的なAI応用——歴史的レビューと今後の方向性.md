@@ -87,4 +87,4 @@ PDF全10ページ(4399〜4408頁。本文は1〜8頁の左段まで、8頁右段
 
 ## 元論文PDF
 
-[元論文PDF](../../../%E6%B7%BB%E4%BB%98%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/PDF/Practical%20AI%20application%20in%20psychiatry%20-%20historical%20review%20and%20future%20directions.pdf)
+[元論文PDF](../../../attachments/pdf/Practical%20AI%20application%20in%20psychiatry%20-%20historical%20review%20and%20future%20directions.pdf)
